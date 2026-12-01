@@ -6,6 +6,8 @@ theme: omics
 paper: plant-promoter-2011
 tags: [promoter prediction, feature selection, genetic algorithm, SVM, plant genomics]
 math: true
+redirect_from:
+  - /publication/2011-01-01-Prediction-of-plant-promoters-based-on-hexamers-and-random-triplet-pair-analysis.html
 ---
 
 Every gene needs a **promoter**, the stretch of DNA upstream of the transcription start site where the

@@ -6,6 +6,13 @@ theme: drugs
 paper: "covid-cdr-2021, covid-cdr-data-2020"
 tags: [COVID-19, combination therapy, network pharmacology, drug repositioning, interactome]
 math: true
+redirect_from:
+  - /_software/COVID-CDR/
+  - /software/COVID-CDR/
+  - /software/2021/07/21/COVID-CDR/
+  - /_software/covid-cdr/
+  - /software/covid-cdr/
+  - /software/2021/07/21/covid-cdr/
 ---
 
 SARS-CoV-2 pathology is **multifactorial**: viral replication, immune dysregulation, cytokine storm and tissue

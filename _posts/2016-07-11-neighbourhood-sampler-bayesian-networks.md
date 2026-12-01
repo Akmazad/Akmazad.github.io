@@ -6,6 +6,8 @@ theme: bayes
 paper: "nbhd-mcmc-2016, uniform-graph-sampling-2016"
 tags: [MCMC, Bayesian networks, structure learning, graph sampling, Neighbourhood sampler]
 math: true
+redirect_from:
+  - /publication/2016-01-01-Uniform-Sampling-of-Directed-and-Undirected-Graphs-Conditional-on-Vertex-Connectivity.html
 ---
 
 Bayesian networks (BNs) are directed acyclic graphs (DAGs) whose edges encode conditional dependencies. They are

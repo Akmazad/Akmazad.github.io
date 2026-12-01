@@ -6,6 +6,11 @@ theme: omics
 paper: kpgminer-2018
 tags: [software, KEGG, pathway analysis, REST API, bioinformatics pipelines]
 math: false
+redirect_from:
+  - /publication/2018-01-01-KPGminer-A-tool-for-retrieving-pathway-genes-from-KEGG-pathway-database.html
+  - /_software/kpgminer/
+  - /software/kpgminer/
+  - /software/2018/01/01/kpgminer/
 ---
 
 Almost every systems-biology pipeline eventually needs the same thing: **the list of genes in each pathway**.

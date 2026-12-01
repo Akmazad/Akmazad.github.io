@@ -6,6 +6,11 @@ theme: cancer
 paper: "voting-module-2013, cancer-module-chapter-2017, netrecon-giw-2011"
 tags: [cancer modules, data integration, copy number aberration, gene expression, PPI network, TCGA]
 math: false
+redirect_from:
+  - /publication/2013-01-01-Voting-based-cancer-module-identification-by-combining-topological-and-data-driven-properties.html
+  - /_software/vtod/
+  - /software/vtod/
+  - /software/2013/08/05/vtod/
 ---
 
 Cancer genomes are disrupted at several levels at once: genes are **amplified or deleted** (copy number

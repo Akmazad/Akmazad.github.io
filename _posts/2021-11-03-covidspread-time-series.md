@@ -6,6 +6,11 @@ theme: medai
 paper: covidspread-2021
 tags: [COVID-19, forecasting, time series, epidemiology, R Shiny]
 math: true
+redirect_from:
+  - /publication/2020-01-01-Real-time-time-series-modelling-for-prediction-of-COVID-19-spread-and-intervention-assessment.html
+  - /_software/covidts/
+  - /software/covidts/
+  - /software/2020/04/29/covidts/
 ---
 
 During the pandemic, dashboards visualised COVID-19 case counts everywhere, but **visualisation is not

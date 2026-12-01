@@ -6,6 +6,11 @@ theme: cancer
 paper: xtalkiis-2018
 tags: [software, pathway cross-talk, host-pathogen, KEGG, inter-species networks]
 math: false
+redirect_from:
+  - /publication/2018-01-01-XTalkiiS-a-tool-for-finding-data-driven-cross-talks-between-intra-inter-species-pathways.html
+  - /_software/xtalkiis/
+  - /software/xtalkiis/
+  - /software/2018/01/01/xtalkiis/
 ---
 
 Cells communicate through **pathway cross-talk**, and in silico studies of cross-talk within a single species have

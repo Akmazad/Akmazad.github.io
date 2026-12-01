@@ -6,6 +6,11 @@ theme: bayes
 paper: lapatinib-2021
 tags: [Bayesian networks, MCMC, ERGM, p1-model, biomarker discovery, TGF-beta, lapatinib resistance]
 math: true
+redirect_from:
+  - /publication/2021-04-01-Discovering-novel-cancer-bio-markers-in-acquired-lapatinib-resistance-using-Bayesian-methods.html
+  - /_software/pathturber/
+  - /software/pathturber/
+  - /software/2021/04/15/pathturber/
 ---
 
 Cancers hijack **signal transduction pathways (STPs)** to grow and resist therapy, but finding *which genes drive*

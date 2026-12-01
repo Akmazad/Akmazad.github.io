@@ -9,6 +9,9 @@ math: false
 redirect_from:
   - /software/2020/06/29/drugsimdb/
   - /drugsimdb/
+  - /publication/2020-06-01-A-comprehensive-integrated-drug-similarity-resource-for-in-silico-drug-repositioning-and-beyond.html
+  - /_software/drugsimdb/
+  - /software/drugsimdb/
 ---
 
 Bringing a new drug to market takes over a decade and enormous investment. **Drug repositioning**, finding new

@@ -6,6 +6,11 @@ theme: bayes
 paper: bnmcmc-2018
 tags: [software, Bayesian networks, MCMC, Hit-and-Run, Neighbourhood sampler, visualisation]
 math: false
+redirect_from:
+  - /publication/2018-01-01-BNMCMC-a-software-for-learning-and-visualizing-Bayesian-networks-using-MCMC-methods.html
+  - /_software/bnmcmc/
+  - /software/bnmcmc/
+  - /software/2018/01/01/bnmcmc/
 ---
 
 Bayesian networks (BNs) are widely used to model biological networks from experimental data, and many packages
