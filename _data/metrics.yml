@@ -1,7 +1,7 @@
 # Citation metrics from Google Scholar, refreshed weekly by .github/workflows/update-metrics.yml
 # (scripts/update_metrics.rb). Edit by hand only if the automatic update is failing.
-as_of: "November 2026"
+as_of: "December 2026"
 source: "Google Scholar"
-citations: 3031
-h_index: 24
-i10_index: 51
+citations: 3212
+h_index: 25
+i10_index: 52
