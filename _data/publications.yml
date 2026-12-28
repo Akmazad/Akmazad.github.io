@@ -29,7 +29,7 @@
   topics: []
   doi: "10.1038/s41591-026-04729-4"
   quartile: "Q1"
-  citations: 1
+  citations: 2
   gbd: true
   open_access: true
   bibkey: GBD2026cervical
@@ -77,7 +77,7 @@
   topics: []
   doi: "10.1038/s41591-026-04661-7"
   quartile: "Q1"
-  citations: 4
+  citations: 5
   gbd: true
   open_access: true
   bibkey: GBD2026measles
@@ -108,7 +108,7 @@
   topics: []
   doi: "10.1016/j.lanwpc.2026.101997"
   quartile: "Q1"
-  citations: 0
+  citations: 3
   gbd: true
   open_access: true
   bibkey: GBD2026amr
@@ -124,7 +124,7 @@
   topics: []
   doi: "10.1001/jamacardio.2026.4068"
   quartile: "Q1"
-  citations: 9
+  citations: 11
   gbd: true
   open_access: true
   bibkey: GBD2026heartfailure
@@ -140,7 +140,7 @@
   topics: []
   doi: "10.1016/j.eclinm.2026.104202"
   quartile: "Q1"
-  citations: 0
+  citations: 1
   gbd: true
   open_access: true
   bibkey: GBD2026tetanus
@@ -156,7 +156,7 @@
   topics: []
   doi: "10.1016/s2352-4642(26)00163-x"
   quartile: "Q1"
-  citations: 2
+  citations: 3
   gbd: true
   open_access: true
   bibkey: GBD2026adolescent
@@ -220,7 +220,7 @@
   topics: []
   doi: "10.1016/s2468-2667(26)00141-6"
   quartile: "Q1"
-  citations: 19
+  citations: 21
   gbd: true
   open_access: true
   bibkey: GBD2026road
@@ -266,7 +266,7 @@
   topics: []
   doi: "10.1016/s1473-3099(26)00295-1"
   quartile: "Q1"
-  citations: 16
+  citations: 19
   gbd: true
   open_access: true
   bibkey: GBD2026tb
@@ -283,7 +283,7 @@
   doi: "10.3390/biomedicines14071459"
   pdf: "/files/papers/ckd-xai-2026.pdf"
   quartile: "Q1"
-  citations: 9
+  citations: 12
   open_access: true
   bibkey: Qureshi2026toward
 
@@ -377,7 +377,7 @@
   role: consortium
   topics: []
   doi: "10.1016/s3050-5038(26)00047-6"
-  citations: 17
+  citations: 21
   gbd: true
   open_access: true
   bibkey: GBD2026maternal
@@ -409,7 +409,7 @@
   topics: []
   doi: "10.1016/s1470-2045(25)00730-2"
   quartile: "Q1"
-  citations: 136
+  citations: 144
   gbd: true
   open_access: true
   featured: true
@@ -426,7 +426,7 @@
   topics: [ai]
   doi: "10.1016/j.atech.2026.101862"
   quartile: "Q1"
-  citations: 5
+  citations: 6
   open_access: true
   bibkey: Khandaker2026transparent
 
@@ -488,7 +488,7 @@
   topics: []
   preprint: "https://doi.org/10.2139/ssrn.5797088"
   quartile: "Q1"
-  citations: 3
+  citations: 8
   gbd: true
   bibkey: GBD2026hiv
 
@@ -531,7 +531,7 @@
   topics: []
   doi: "10.1016/s1473-3099(25)00689-9"
   quartile: "Q1"
-  citations: 142
+  citations: 152
   gbd: true
   open_access: true
   bibkey: GBD2026lri
@@ -562,7 +562,7 @@
   doi: "10.1186/s13677-025-00815-z"
   pdf: "/files/papers/spectranet-2025.pdf"
   quartile: "Q1"
-  citations: 4
+  citations: 5
   open_access: true
   bibkey: Siddiqui2025spectranet
 
@@ -595,7 +595,7 @@
   pdf: "/files/papers/fedecg-2025.pdf"
   note: "Editor's Choice, Diagnostics"
   quartile: "Q2"
-  citations: 13
+  citations: 15
   open_access: true
   bibkey: Sathi2025explainable
 
@@ -611,7 +611,7 @@
   doi: "10.1038/s41598-025-20304-2"
   pdf: "/files/papers/basalt-concrete-2025.pdf"
   quartile: "Q1"
-  citations: 16
+  citations: 17
   open_access: true
   bibkey: Haque2025machine
 
@@ -704,7 +704,7 @@
   pdf: "/files/papers/plantcarenet-2025.pdf"
   blog: "/blog/2025/plantcarenet/"
   quartile: "Q1"
-  citations: 46
+  citations: 47
   open_access: true
   bibkey: Islam2025plantcarenet
 
@@ -784,7 +784,7 @@
   doi: "10.1109/access.2025.3586781"
   pdf: "/files/papers/legalmind-2025.pdf"
   quartile: "Q1"
-  citations: 58
+  citations: 61
   open_access: true
   bibkey: Raju2025legalmind
 
@@ -847,7 +847,7 @@
   topics: [medai]
   doi: "10.1016/j.rineng.2024.103381"
   quartile: "Q1"
-  citations: 54
+  citations: 56
   open_access: true
   bibkey: Sathi2024interpretable
 
@@ -911,7 +911,7 @@
   topics: [ai]
   doi: "10.1007/s42979-024-02922-1"
   quartile: "Q2"
-  citations: 21
+  citations: 22
   bibkey: Imran2024faceengine
 
 - id: hypopharyngeal-2024
@@ -1112,7 +1112,7 @@
   doi: "10.3390/s23177452"
   pdf: "/files/papers/eeg-har-lime-2023.pdf"
   quartile: "Q1"
-  citations: 104
+  citations: 105
   open_access: true
   bibkey: Hussain2023explainable
 
@@ -1144,7 +1144,7 @@
   doi: "10.3390/electronics12173541"
   pdf: "/files/papers/safetymed-2023.pdf"
   quartile: "Q2"
-  citations: 131
+  citations: 135
   open_access: true
   bibkey: Faruqui2023safetymed
 
@@ -1235,7 +1235,7 @@
   doi: "10.3390/jpm12081211"
   pdf: "/files/papers/ovarian-2022.pdf"
   quartile: "Q1"
-  citations: 103
+  citations: 106
   open_access: true
   bibkey: Ahamad2022earlystage
 
@@ -1250,7 +1250,7 @@
   topics: [ai]
   doi: "10.3390/app12105275"
   pdf: "/files/papers/non-newtonian-2022.pdf"
-  citations: 6
+  citations: 7
   open_access: true
   bibkey: AlAshhab2022mutual
 
@@ -1265,7 +1265,7 @@
   topics: [medai]
   doi: "10.1016/j.compbiomed.2022.105539"
   quartile: "Q1"
-  citations: 247
+  citations: 251
   featured: true
   bibkey: Aurna2022classification
 
@@ -1312,7 +1312,7 @@
   doi: "10.1109/jtehm.2022.3177710"
   pdf: "/files/papers/har-cnn-lstm-2022.pdf"
   quartile: "Q1"
-  citations: 395
+  citations: 400
   open_access: true
   featured: true
   bibkey: Khatun2022deep
@@ -1362,7 +1362,7 @@
   topics: [medai]
   doi: "10.1016/j.compbiomed.2021.104961"
   quartile: "Q1"
-  citations: 217
+  citations: 218
   bibkey: Faruqui2021lungnet
 
 - id: bcg-covid-2021
@@ -1392,7 +1392,7 @@
   doi: "10.3390/diagnostics11081383"
   pdf: "/files/papers/covid-mortality-2021.pdf"
   quartile: "Q2"
-  citations: 56
+  citations: 57
   open_access: true
   bibkey: Aktar2021machine
 
@@ -1428,7 +1428,7 @@
   doi: "10.2196/25884"
   pdf: "/files/papers/covid-severity-2021.pdf"
   quartile: "Q1"
-  citations: 104
+  citations: 105
   open_access: true
   bibkey: Aktar2021machineb
 
@@ -1478,7 +1478,7 @@
   doi: "10.1109/access.2021.3091487"
   pdf: "/files/papers/eeg-emotion-2021.pdf"
   quartile: "Q1"
-  citations: 229
+  citations: 230
   open_access: true
   bibkey: Islam2021emotion
 
@@ -1494,7 +1494,7 @@
   doi: "10.1109/access.2021.3091642"
   pdf: "/files/papers/hri-attention-2021.pdf"
   quartile: "Q1"
-  citations: 60
+  citations: 61
   open_access: true
   bibkey: Chakraborty2021humanrobot
 
@@ -1510,7 +1510,7 @@
   doi: "10.1109/jtehm.2021.3073629"
   pdf: "/files/papers/ckd-2021.pdf"
   quartile: "Q1"
-  citations: 136
+  citations: 137
   open_access: true
   bibkey: RashedAlMahfuz2021clinically
 
@@ -1737,7 +1737,7 @@
   pdf: "/files/papers/voting-module-2013.pdf"
   blog: "/blog/2013/vtod-voting-based-cancer-modules/"
   quartile: "Q1"
-  citations: 10
+  citations: 11
   open_access: true
   featured: true
   bibkey: Azad2013votingbased

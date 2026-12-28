@@ -2,6 +2,6 @@
 # (scripts/update_metrics.rb). Edit by hand only if the automatic update is failing.
 as_of: "December 2026"
 source: "Google Scholar"
-citations: 3212
+citations: 3296
 h_index: 25
-i10_index: 52
+i10_index: 54
